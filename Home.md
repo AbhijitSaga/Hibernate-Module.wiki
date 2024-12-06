@@ -1,4 +1,5 @@
 `Configuration: "The Configuration class in Hibernate is used to set up the framework. It reads the hibernate.cfg.xml file to get the settings needed to create the SessionFactory```
+
 `2.SessionFactory: The SessionFactory in Hibernate is a heavyweight, thread-safe object that is responsible for creating and managing Session instances. It is configured during the application's startup using configuration settings, typically from a hibernate.cfg.xml file. Given its high cost of creation, a SessionFactory is usually instantiated once and shared across the entire application to manage database connections efficiently.`
 
 `Session: A Session in Hibernate represents a single-threaded unit of work that acts as a runtime interface between a Java application and the database. It provides methods for storing, updating, and retrieving objects.`
