@@ -19,6 +19,7 @@
 `Transient State ------save(), persist(), saveOrUpdate()----> Persistent Stat ----- evict(), close() session-------> Detached State`
 
 `Hibernate Dirty Checking(it works on First-Level Cache): Hibernate dirty checking is a mechanism that automatically detects changes made to persistent state(SongObj in side session). When an entity is loaded, Hibernate creates a snapshot of a persistent state object. If any property of the snapshot object is modified, Hibernate marks it as "dirty".`
+
 `How it works:`
 
 `Entity loading: Hibernate creates a copy(snapshot song object) of the Song object when it's loaded into the session.`
